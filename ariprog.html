@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Arithmetic Progression</title>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="subject-page">
+
+  <!-- Use h1 for the main title to match your CSS style -->
+  <h1>Arithmetic Progression</h1>
+
+  <p>Example of an Arithmetic Progression:</p>
+  <p class="math">$$2, 5, 8, 11, 14, 17, 20$$</p>
+
+  <h2>n-th Term Formula:</h2>
+  <p class="math">$$a_n = a_1 + (n-1)d$$</p>
+
+  <p>Where <em>a₁</em> = 2 (first term) and <em>d</em> = 3 (common difference).</p>
+
+
+  <h1>Arithmetic Progression Question</h1>
+
+  <p><strong>Question:</strong> In an AP, the 5th term is \(20\) and the 12th term is \(48\). Find the common difference, the first term, and the first 6 terms.</p>
+
+  <p><strong>Solution:</strong></p>
+
+  <p class="math">
+    Using \(a_n = a_1 + (n-1)d\):<br>
+    \(a_5 = a_1 + 4d = 20\)<br>
+    \(a_{12} = a_1 + 11d = 48\)
+  </p>
+
+  <p class="math">
+    Subtract: \( (a_1 + 11d) - (a_1 + 4d) = 48 - 20 \Rightarrow 7d = 28 \Rightarrow d = 4\)
+  </p>
+
+  <p class="math">
+    Find \(a_1\): \(a_1 + 4(4) = 20 \Rightarrow a_1 = 4\)
+  </p>
+
+  <p class="math">
+    First 6 terms: \(a_1 = 4, a_2 = 8, a_3 = 12, a_4 = 16, a_5 = 20, a_6 = 24\)
+  </p>
+
+
+  <div class="container">
+
+  <!-- Practice 1 -->
+  <div class="practice">
+    <h3>Practice 1</h3>
+    <p>In an AP, the 3rd term is \(12\) and the 8th term is \(32\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer1">
+      <p>d = 4</p>
+      <p>a₁ = 4</p>
+      <p>First 6 terms: 4, 8, 12, 16, 20, 24</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(1)">Show Answer</button>
+  </div>
+
+  <!-- Practice 2 -->
+  <div class="practice">
+    <h3>Practice 2</h3>
+    <p>In an AP, the 5th term is \(20\) and the 12th term is \(48\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer2">
+      <p>d = 4</p>
+      <p>a₁ = 4</p>
+      <p>First 6 terms: 4, 8, 12, 16, 20, 24</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(2)">Show Answer</button>
+  </div>
+
+  <!-- Practice 3 -->
+  <div class="practice">
+    <h3>Practice 3</h3>
+    <p>In an AP, the 4th term is \(15\) and the 10th term is \(33\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer3">
+      <p>d = 3</p>
+      <p>a₁ = 6</p>
+      <p>First 6 terms: 6, 9, 12, 15, 18, 21</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(3)">Show Answer</button>
+  </div>
+
+  <!-- Practice 4 -->
+  <div class="practice">
+    <h3>Practice 4</h3>
+    <p>In an AP, the 7th term is \(40\) and the 12th term is \(65\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer4">
+      <p>d = 5</p>
+      <p>a₁ = 10</p>
+      <p>First 6 terms: 10, 15, 20, 25, 30, 35</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(4)">Show Answer</button>
+  </div>
+
+  <!-- Practice 5 -->
+  <div class="practice">
+    <h3>Practice 5</h3>
+    <p>In an AP, the 2nd term is \(-1\) and the 8th term is \(17\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer5">
+      <p>d = 3</p>
+      <p>a₁ = -4</p>
+      <p>First 6 terms: -4, -1, 2, 5, 8, 11</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(5)">Show Answer</button>
+  </div>
+
+  <!-- Practice 6 -->
+  <div class="practice">
+    <h3>Practice 6</h3>
+    <p>In an AP, the 6th term is \(0\) and the 10th term is \(-16\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer6">
+      <p>d = -4</p>
+      <p>a₁ = 20</p>
+      <p>First 6 terms: 20, 16, 12, 8, 4, 0</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(6)">Show Answer</button>
+  </div>
+
+  <!-- Practice 7 -->
+  <div class="practice">
+    <h3>Practice 7</h3>
+    <p>In an AP, the 3rd term is \(5\) and the 9th term is \(23\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer7">
+      <p>d = 3</p>
+      <p>a₁ = -1</p>
+      <p>First 6 terms: -1, 2, 5, 8, 11, 14</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(7)">Show Answer</button>
+  </div>
+
+  <!-- Practice 8 -->
+  <div class="practice">
+    <h3>Practice 8</h3>
+    <p>In an AP, the 5th term is \(-10\) and the 12th term is \(11\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer8">
+      <p>d = 3</p>
+      <p>a₁ = -22</p>
+      <p>First 6 terms: -22, -19, -16, -13, -10, -7</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(8)">Show Answer</button>
+  </div>
+
+  <!-- Practice 9 -->
+  <div class="practice">
+    <h3>Practice 9</h3>
+    <p>In an AP, the 2nd term is \(7\) and the 9th term is \(35\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer9">
+      <p>d = 4</p>
+      <p>a₁ = 3</p>
+      <p>First 6 terms: 3, 7, 11, 15, 19, 23</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(9)">Show Answer</button>
+  </div>
+
+  <!-- Practice 10 -->
+  <div class="practice">
+    <h3>Practice 10</h3>
+    <p>In an AP, the 6th term is \(24\) and the 11th term is \(39\). Find \(d\), \(a_1\), and first 6 terms.</p>
+    <div class="answer" id="answer10">
+      <p>d = 3</p>
+      <p>a₁ = 9</p>
+      <p>First 6 terms: 9, 12, 15, 18, 21, 24</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(10)">Show Answer</button>
+  </div>
+
+</div>
+
+<script>
+  function toggleAnswer(n) {
+    const ans = document.getElementById(`answer${n}`);
+    if (ans.style.display === "block") {
+      ans.style.display = "none";
+    } else {
+      ans.style.display = "block";
+    }
+  }
+</script>
+</body>
+</html>

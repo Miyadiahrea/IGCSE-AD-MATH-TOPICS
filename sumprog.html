@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sum of Progressions</title>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="subject-page">
+
+  <!-- ══════════════════════════════════════════
+       ARITHMETIC SUM
+  ══════════════════════════════════════════ -->
+  <h1>Sum of an Arithmetic Progression</h1>
+
+  <!-- ── Formula 1 ── -->
+  <h2>Formula 1 — Use when you know the <em>last term</em> \(a_n\):</h2>
+  <p class="math">$$S_n = \frac{n}{2}(a_1 + a_n)$$</p>
+
+  <p><strong>Example:</strong> An AP has first term \(a_1 = 7\), last term \(a_n = 43\), and 10 terms. Find \(S_{10}\).</p>
+  <p class="math">
+    \(S_{10} = \dfrac{10}{2}(7 + 43) = 5 \times 50 = \boxed{250}\)
+  </p>
+  <p>✔ Both the first and last terms are given directly, so Formula 1 is the fastest choice.</p>
+
+  <hr style="margin: 2rem 0; border-color: #ccc;">
+
+  <!-- ── Formula 2 ── -->
+  <h2>Formula 2 — Use when you know the <em>common difference</em> \(d\) (no last term given):</h2>
+  <p class="math">$$S_n = \frac{n}{2}\bigl(2a_1 + (n-1)d\bigr)$$</p>
+
+  <p><strong>Example:</strong> An AP has \(a_1 = 3\) and \(d = 5\). Find the sum of the first 8 terms.</p>
+  <p class="math">
+    \(S_8 = \dfrac{8}{2}\bigl(2(3) + (8-1)(5)\bigr)\)<br><br>
+    \(= 4\,(6 + 35)\)<br><br>
+    \(= 4 \times 41 = \boxed{164}\)
+  </p>
+  <p>✔ No last term is given — only \(d\) — so Formula 2 must be used.</p>
+
+  <hr style="margin: 2.5rem 0; border-color: #888;">
+
+  <!-- ══════════════════════════════════════════
+       GEOMETRIC SUM
+  ══════════════════════════════════════════ -->
+  <h1>Sum of a Geometric Progression</h1>
+
+  <!-- ── Formula 3 ── -->
+  <h2>Formula 3 — Use when the ratio is a <em>fraction</em> (\(r &lt; 1\)):</h2>
+  <p class="math">$$S_n = \frac{a_1(1 - r^n)}{1 - r}$$</p>
+
+  <p><strong>Example:</strong> A GP has \(a_1 = 64\) and \(r = \tfrac{1}{2}\). Find the sum of the first 5 terms.</p>
+  <p class="math">
+    \(S_5 = \dfrac{64\!\left(1 - \left(\tfrac{1}{2}\right)^5\right)}{1 - \tfrac{1}{2}}
+           = \dfrac{64\!\left(1 - \tfrac{1}{32}\right)}{\tfrac{1}{2}}
+           = \dfrac{64 \times \tfrac{31}{32}}{\tfrac{1}{2}}
+           = 2 \times 64 \times \tfrac{31}{32} = \boxed{124}\)
+  </p>
+  <p>Check: \(64 + 32 + 16 + 8 + 4 = 124\) ✓</p>
+  <p>✔ Since \(r = \tfrac{1}{2} &lt; 1\), the denominator \(1 - r\) stays positive — Formula 3 is ideal.</p>
+
+  <hr style="margin: 2rem 0; border-color: #ccc;">
+
+  <!-- ── Formula 4 ── -->
+  <h2>Formula 4 — Use when the ratio is <em>greater than 1</em> (\(r &gt; 1\)):</h2>
+  <p class="math">$$S_n = \frac{a_1(r^n - 1)}{r - 1}$$</p>
+
+  <p><strong>Example:</strong> A GP has \(a_1 = 2\) and \(r = 3\). Find the sum of the first 5 terms.</p>
+  <p class="math">
+    \(S_5 = \dfrac{2(3^5 - 1)}{3 - 1}
+           = \dfrac{2(243 - 1)}{2}
+           = \dfrac{2 \times 242}{2} = \boxed{242}\)
+  </p>
+  <p>Check: \(2 + 6 + 18 + 54 + 162 = 242\) ✓</p>
+  <p>✔ Since \(r = 3 &gt; 1\), the denominator \(r - 1\) stays positive — Formula 4 is ideal.</p>
+
+  <hr style="margin: 2.5rem 0; border-color: #888;">
+
+  <!-- ══════════════════════════════════════════
+       PRACTICE
+  ══════════════════════════════════════════ -->
+  <h1>Practice Questions</h1>
+
+  <div class="container">
+
+    <!-- ── AP label ── -->
+    <div class="practice" style="grid-column: 1 / -1;">
+      <h3 style="text-align:center; color:#555;">— Arithmetic Sum Questions —</h3>
+    </div>
+
+    <!-- AP 1 -->
+    <div class="practice">
+      <h3>AP Practice 1</h3>
+      <p>An AP has \(a_1 = 6\), last term \(a_n = 60\), and 10 terms. Find \(S_{10}\).</p>
+      <div class="answer" id="answer1">
+        <p>Use Formula 1 (first &amp; last term given):</p>
+        <p>\(S_{10} = \dfrac{10}{2}(6 + 60) = 5 \times 66 = \mathbf{330}\)</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(1)">Show Answer</button>
+    </div>
+
+    <!-- AP 2 -->
+    <div class="practice">
+      <h3>AP Practice 2</h3>
+      <p>Find the sum of the AP: \(5, 8, 11, \ldots, 56\).</p>
+      <div class="answer" id="answer2">
+        <p>Use Formula 1. First find \(n\): \(a_n = 5+(n-1)3=56 \Rightarrow n=18\)</p>
+        <p>\(S_{18} = \dfrac{18}{2}(5 + 56) = 9 \times 61 = \mathbf{549}\)</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(2)">Show Answer</button>
+    </div>
+
+    <!-- AP 3 -->
+    <div class="practice">
+      <h3>AP Practice 3</h3>
+      <p>An AP has \(a_1 = 4\) and \(d = 6\). Find \(S_{12}\).</p>
+      <div class="answer" id="answer3">
+        <p>Use Formula 2 (last term not given):</p>
+        <p>\(S_{12} = \dfrac{12}{2}(2(4)+11(6)) = 6(8+66) = 6 \times 74 = \mathbf{444}\)</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(3)">Show Answer</button>
+    </div>
+
+    <!-- AP 4 -->
+    <div class="practice">
+      <h3>AP Practice 4</h3>
+      <p>An AP has \(a_1 = -3\) and \(d = 4\). Find the sum of the first 10 terms.</p>
+      <div class="answer" id="answer4">
+        <p>Use Formula 2:</p>
+        <p>\(S_{10} = \dfrac{10}{2}(2(-3)+9(4)) = 5(-6+36) = 5 \times 30 = \mathbf{150}\)</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(4)">Show Answer</button>
+    </div>
+
+    <!-- AP 5 -->
+    <div class="practice">
+      <h3>AP Practice 5</h3>
+      <p>An AP has \(a_1 = 20\) and \(d = -3\). Find \(S_8\).</p>
+      <div class="answer" id="answer5">
+        <p>Use Formula 2 (decreasing AP, \(d\) is negative):</p>
+        <p>\(S_8 = \dfrac{8}{2}(2(20)+7(-3)) = 4(40-21) = 4 \times 19 = \mathbf{76}\)</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(5)">Show Answer</button>
+    </div>
+
+    <!-- ── GP label ── -->
+    <div class="practice" style="grid-column: 1 / -1;">
+      <h3 style="text-align:center; color:#555;">— Geometric Sum Questions —</h3>
+    </div>
+
+    <!-- GP 1 -->
+    <div class="practice">
+      <h3>GP Practice 1</h3>
+      <p>A GP has \(a_1 = 3\) and \(r = 2\). Find \(S_6\).</p>
+      <div class="answer" id="answer6">
+        <p>Use Formula 4 (\(r = 2 > 1\)):</p>
+        <p>\(S_6 = \dfrac{3(2^6-1)}{2-1} = 3 \times 63 = \mathbf{189}\)</p>
+        <p>Check: \(3+6+12+24+48+96=189\) ✓</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(6)">Show Answer</button>
+    </div>
+
+    <!-- GP 2 -->
+    <div class="practice">
+      <h3>GP Practice 2</h3>
+      <p>A GP has \(a_1 = 4\) and \(r = 5\). Find \(S_4\).</p>
+      <div class="answer" id="answer7">
+        <p>Use Formula 4 (\(r = 5 > 1\)):</p>
+        <p>\(S_4 = \dfrac{4(5^4-1)}{5-1} = \dfrac{4(625-1)}{4} = \mathbf{624}\)</p>
+        <p>Check: \(4+20+100+500=624\) ✓</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(7)">Show Answer</button>
+    </div>
+
+    <!-- GP 3 -->
+    <div class="practice">
+      <h3>GP Practice 3</h3>
+      <p>A GP has \(a_1 = 81\) and \(r = \tfrac{1}{3}\). Find \(S_4\).</p>
+      <div class="answer" id="answer8">
+        <p>Use Formula 3 (\(r = \tfrac{1}{3} &lt; 1\)):</p>
+        <p>\(S_4 = \dfrac{81\!\left(1-\left(\tfrac{1}{3}\right)^4\right)}{1-\tfrac{1}{3}} = \dfrac{81\!\left(\tfrac{80}{81}\right)}{\tfrac{2}{3}} = \dfrac{80}{\tfrac{2}{3}} = 80 \times \tfrac{3}{2} = \mathbf{120}\)</p>
+        <p>Check: \(81+27+9+3=120\) ✓</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(8)">Show Answer</button>
+    </div>
+
+    <!-- GP 4 -->
+    <div class="practice">
+      <h3>GP Practice 4</h3>
+      <p>A GP has \(a_1 = 160\) and \(r = \tfrac{1}{2}\). Find \(S_5\).</p>
+      <div class="answer" id="answer9">
+        <p>Use Formula 3 (\(r = \tfrac{1}{2} &lt; 1\)):</p>
+        <p>\(S_5 = \dfrac{160\!\left(1-\left(\tfrac{1}{2}\right)^5\right)}{1-\tfrac{1}{2}} = \dfrac{160 \times \tfrac{31}{32}}{\tfrac{1}{2}} = 2 \times 160 \times \tfrac{31}{32} = \mathbf{310}\)</p>
+        <p>Check: \(160+80+40+20+10=310\) ✓</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(9)">Show Answer</button>
+    </div>
+
+    <!-- GP 5 -->
+    <div class="practice">
+      <h3>GP Practice 5</h3>
+      <p>The first term of a GP is \(6\) and \(r = 3\). The sum equals \(726\). Find \(n\).</p>
+      <div class="answer" id="answer10">
+        <p>Use Formula 4:</p>
+        <p>\(\dfrac{6(3^n-1)}{3-1} = 726 \Rightarrow \dfrac{6(3^n-1)}{2} = 726 \Rightarrow 3(3^n-1)=726\)</p>
+        <p>\(3^n - 1 = 242 \Rightarrow 3^n = 243 = 3^5 \Rightarrow \mathbf{n = 5}\)</p>
+        <p>Check: \(6+18+54+162+486=726\) ✓</p>
+      </div>
+      <button class="show-button" onclick="toggleAnswer(10)">Show Answer</button>
+    </div>
+
+  </div>
+
+<script>
+  function toggleAnswer(n) {
+    const ans = document.getElementById(`answer${n}`);
+    if (ans.style.display === "block") {
+      ans.style.display = "none";
+    } else {
+      ans.style.display = "block";
+    }
+  }
+</script>
+</body>
+</html>

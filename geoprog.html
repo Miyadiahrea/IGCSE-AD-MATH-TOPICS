@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Geometric Progression</title>
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="subject-page">
+
+  <h1>Geometric Progression</h1>
+
+  <p>Example of a Geometric Progression:</p>
+  <p class="math">$$3, 6, 12, 24, 48, 96, 192$$</p>
+
+  <h2>n-th Term Formula:</h2>
+  <p class="math">$$a_n = a_1 \cdot r^{\,n-1}$$</p>
+
+  <p>Where <em>a₁</em> = 3 (first term) and <em>r</em> = 2 (common ratio).</p>
+
+
+  <h1>Geometric Progression Question</h1>
+
+  <p><strong>Question:</strong> In a GP, the 2nd term is \(6\) and the 5th term is \(48\). Find the common ratio, the first term, and the first 6 terms.</p>
+
+  <p><strong>Solution:</strong></p>
+
+  <p class="math">
+    Using \(a_n = a_1 \cdot r^{n-1}\):<br>
+    \(a_2 = a_1 \cdot r = 6\)<br>
+    \(a_5 = a_1 \cdot r^4 = 48\)
+  </p>
+
+  <p class="math">
+    Divide: \(\dfrac{a_1 \cdot r^4}{a_1 \cdot r} = \dfrac{48}{6} \Rightarrow r^3 = 8 \Rightarrow r = 2\)
+  </p>
+
+  <p class="math">
+    Find \(a_1\): \(a_1 \cdot 2 = 6 \Rightarrow a_1 = 3\)
+  </p>
+
+  <p class="math">
+    First 6 terms: \(a_1 = 3,\ a_2 = 6,\ a_3 = 12,\ a_4 = 24,\ a_5 = 48,\ a_6 = 96\)
+  </p>
+
+
+  <div class="container">
+
+  <!-- Practice 1 -->
+  <div class="practice">
+    <h3>Practice 1</h3>
+    <p>In a GP, the 3rd term is \(4\) and the 7th term is \(64\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer1">
+      <p>r = 2</p>
+      <p>a₁ = 1</p>
+      <p>First 6 terms: 1, 2, 4, 8, 16, 32</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(1)">Show Answer</button>
+  </div>
+
+  <!-- Practice 2 -->
+  <div class="practice">
+    <h3>Practice 2</h3>
+    <p>In a GP, the 3rd term is \(18\) and the 6th term is \(486\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer2">
+      <p>r = 3</p>
+      <p>a₁ = 2</p>
+      <p>First 6 terms: 2, 6, 18, 54, 162, 486</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(2)">Show Answer</button>
+  </div>
+
+  <!-- Practice 3 -->
+  <div class="practice">
+    <h3>Practice 3</h3>
+    <p>In a GP, the 2nd term is \(10\) and the 5th term is \(1250\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer3">
+      <p>r = 5</p>
+      <p>a₁ = 2</p>
+      <p>First 6 terms: 2, 10, 50, 250, 1250, 6250</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(3)">Show Answer</button>
+  </div>
+
+  <!-- Practice 4 -->
+  <div class="practice">
+    <h3>Practice 4</h3>
+    <p>In a GP, the 2nd term is \(12\) and the 4th term is \(108\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer4">
+      <p>r = 3</p>
+      <p>a₁ = 4</p>
+      <p>First 6 terms: 4, 12, 36, 108, 324, 972</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(4)">Show Answer</button>
+  </div>
+
+  <!-- Practice 5 -->
+  <div class="practice">
+    <h3>Practice 5</h3>
+    <p>In a GP, the 4th term is \(81\) and the 6th term is \(729\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer5">
+      <p>r = 3</p>
+      <p>a₁ = 3</p>
+      <p>First 6 terms: 3, 9, 27, 81, 243, 729</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(5)">Show Answer</button>
+  </div>
+
+  <!-- Practice 6 -->
+  <div class="practice">
+    <h3>Practice 6</h3>
+    <p>In a GP, the 3rd term is \(45\) and the 5th term is \(405\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer6">
+      <p>r = 3</p>
+      <p>a₁ = 5</p>
+      <p>First 6 terms: 5, 15, 45, 135, 405, 1215</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(6)">Show Answer</button>
+  </div>
+
+  <!-- Practice 7 -->
+  <div class="practice">
+    <h3>Practice 7</h3>
+    <p>In a GP, the 3rd term is \(36\) and the 6th term is \(288\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer7">
+      <p>r = 2</p>
+      <p>a₁ = 9</p>
+      <p>First 6 terms: 9, 18, 36, 72, 144, 288</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(7)">Show Answer</button>
+  </div>
+
+  <!-- Practice 8 -->
+  <div class="practice">
+    <h3>Practice 8</h3>
+    <p>In a GP, the 2nd term is \(20\) and the 5th term is \(2500\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer8">
+      <p>r = 5</p>
+      <p>a₁ = 4</p>
+      <p>First 6 terms: 4, 20, 100, 500, 2500, 12500</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(8)">Show Answer</button>
+  </div>
+
+  <!-- Practice 9 -->
+  <div class="practice">
+    <h3>Practice 9</h3>
+    <p>In a GP, the 2nd term is \(48\) and the 5th term is \(6\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer9">
+      <p>r = 1/2</p>
+      <p>a₁ = 96</p>
+      <p>First 6 terms: 96, 48, 24, 12, 6, 3</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(9)">Show Answer</button>
+  </div>
+
+  <!-- Practice 10 -->
+  <div class="practice">
+    <h3>Practice 10</h3>
+    <p>In a GP, the 3rd term is \(100\) and the 5th term is \(10000\). Find \(r\), \(a_1\), and the first 6 terms.</p>
+    <div class="answer" id="answer10">
+      <p>r = 10</p>
+      <p>a₁ = 1</p>
+      <p>First 6 terms: 1, 10, 100, 1000, 10000, 100000</p>
+    </div>
+    <button class="show-button" onclick="toggleAnswer(10)">Show Answer</button>
+  </div>
+
+</div>
+
+<script>
+  function toggleAnswer(n) {
+    const ans = document.getElementById(`answer${n}`);
+    if (ans.style.display === "block") {
+      ans.style.display = "none";
+    } else {
+      ans.style.display = "block";
+    }
+  }
+</script>
+</body>
+</html>
